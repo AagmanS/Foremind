@@ -22,8 +22,11 @@ This project is a comprehensive demand forecasting system for lithium EV batteri
 - `explainability.py`: SHAP visualizations.
 - `green_score.py`: Logic for sustainability scoring.
 - `generate_mock_data.py`: Script to generate sample data.
+- `frontend/`: React + Vite frontend application providing a modern UI.
 
 ## 🛠 Setup & Run
+
+### 🖥️ Backend (Streamlit & Python Engine)
 
 1.  **Install Dependencies**:
     ```bash
@@ -40,10 +43,31 @@ This project is a comprehensive demand forecasting system for lithium EV batteri
     ```bash
     streamlit run app.py
     ```
+    *(Note: On Windows, you can alternatively run the `run.bat` script to automate backend setup and startup).*
 
 4.  **NewsAPI Key**:
     - Get a free API key from [newsapi.org](https://newsapi.org).
     - Enter it in the sidebar when running the app.
+
+### 🎨 Frontend (React + Vite UI)
+
+A modern web interface has been added to interact with the project more seamlessly.
+
+1.  **Navigate to the frontend directory**:
+    ```bash
+    cd frontend
+    ```
+
+2.  **Install Node dependencies**:
+    ```bash
+    npm install
+    ```
+
+3.  **Start the development server**:
+    ```bash
+    npm run dev
+    ```
+    This will start the UI development server (typically available at `http://localhost:5173`).
 
 ## 📊 Usage
 
